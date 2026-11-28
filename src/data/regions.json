@@ -1,18 +1,165 @@
 {
-    "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.regions.schema.json",
-    "ExampleRegion":{
-        "connects_to": ["Second Region"],
-        "requires": "|Ryu| or {YamlCompare(Example_Range >= example )}",
-        "starting": true
-    },
-    "Second Region": {
-        "requires": "|@Characters:1|",
-        "connects_to": ["Third Region"],
-        "exit_requires": {
-            "Third Region": "|@Characters:5|"
-        }
-    },
-    "Third Region": {
-        "connects_to": []
-    }
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.regions.schema.json",
+  "Hospital Lobby": {
+    "starting": true,
+    "connects_to": [
+      "Operating Room: Heart Transplant",
+      "Operating Room: Double Kidney Transplant",
+      "Operating Room: Brain Transplant",
+      "Operating Room: Eye Transplant",
+      "Operating Room: Teeth Transplant",
+      "Corridor: Heart Transplant",
+      "Corridor: Double Kidney Transplant",
+      "Corridor: Brain Transplant",
+      "Corridor: Eye Transplant",
+      "Corridor: Teeth Transplant",
+      "Ambulance: Heart Transplant",
+      "Ambulance: Double Kidney Transplant",
+      "Ambulance: Brain Transplant",
+      "Ambulance: Eye Transplant",
+      "Ambulance: Teeth Transplant",
+      "Space: Heart Transplant",
+      "Space: Double Kidney Transplant",
+      "Space: Brain Transplant",
+      "Space: Eye Transplant",
+      "Space: Teeth Transplant",
+      "Outer Space: Pewdsball Transplant",
+      "Outer Space: Birgirspallex Transplant",
+      "Outer Space: Gobbleshaft Transplant",
+      "Outer Space: Cubed Trangrifier Transplant",
+      "Outer Space: Gavichal Transplant",
+      "Outer Space: Robbaloraz Transplant"
+    ],
+    "requires": ""
+  },
+  "Operating Room: Heart Transplant": {
+    "starting": false,
+    "connects_to": [],
+    "requires": "|Unlock Operating Room Heart Transplant|"
+  },
+  "Operating Room: Double Kidney Transplant": {
+    "starting": false,
+    "connects_to": [],
+    "requires": "|Unlock Operating Room Double Kidney Transplant|"
+  },
+  "Operating Room: Brain Transplant": {
+    "starting": false,
+    "connects_to": [],
+    "requires": "|Unlock Operating Room Brain Transplant|"
+  },
+  "Operating Room: Eye Transplant": {
+    "starting": false,
+    "connects_to": [],
+    "requires": "|Unlock Operating Room Eye Transplant|"
+  },
+  "Operating Room: Teeth Transplant": {
+    "starting": false,
+    "connects_to": [],
+    "requires": "|Unlock Operating Room Teeth Transplant|"
+  },
+  "Corridor: Heart Transplant": {
+    "starting": false,
+    "connects_to": [],
+    "requires": "|Unlock Corridor Heart Transplant|"
+  },
+  "Corridor: Double Kidney Transplant": {
+    "starting": false,
+    "connects_to": [],
+    "requires": "|Unlock Corridor Double Kidney Transplant|"
+  },
+  "Corridor: Brain Transplant": {
+    "starting": false,
+    "connects_to": [],
+    "requires": "|Unlock Corridor Brain Transplant|"
+  },
+  "Corridor: Eye Transplant": {
+    "starting": false,
+    "connects_to": [],
+    "requires": "|Unlock Corridor Eye Transplant|"
+  },
+  "Corridor: Teeth Transplant": {
+    "starting": false,
+    "connects_to": [],
+    "requires": "|Unlock Corridor Teeth Transplant|"
+  },
+  "Ambulance: Heart Transplant": {
+    "starting": false,
+    "connects_to": [],
+    "requires": "|Unlock Ambulance Heart Transplant|"
+  },
+  "Ambulance: Double Kidney Transplant": {
+    "starting": false,
+    "connects_to": [],
+    "requires": "|Unlock Ambulance Double Kidney Transplant|"
+  },
+  "Ambulance: Brain Transplant": {
+    "starting": false,
+    "connects_to": [],
+    "requires": "|Unlock Ambulance Brain Transplant|"
+  },
+  "Ambulance: Eye Transplant": {
+    "starting": false,
+    "connects_to": [],
+    "requires": "|Unlock Ambulance Eye Transplant|"
+  },
+  "Ambulance: Teeth Transplant": {
+    "starting": false,
+    "connects_to": [],
+    "requires": "|Unlock Ambulance Teeth Transplant|"
+  },
+  "Space: Heart Transplant": {
+    "starting": false,
+    "connects_to": [],
+    "requires": "|Unlock Space Heart Transplant|"
+  },
+  "Space: Double Kidney Transplant": {
+    "starting": false,
+    "connects_to": [],
+    "requires": "|Unlock Space Double Kidney Transplant|"
+  },
+  "Space: Brain Transplant": {
+    "starting": false,
+    "connects_to": [],
+    "requires": "|Unlock Space Brain Transplant|"
+  },
+  "Space: Eye Transplant": {
+    "starting": false,
+    "connects_to": [],
+    "requires": "|Unlock Space Eye Transplant|"
+  },
+  "Space: Teeth Transplant": {
+    "starting": false,
+    "connects_to": [],
+    "requires": "|Unlock Space Teeth Transplant|"
+  },
+  "Outer Space: Pewdsball Transplant": {
+    "starting": false,
+    "connects_to": [],
+    "requires": "|Unlock Outer Space Pewdsball Transplant|"
+  },
+  "Outer Space: Birgirspallex Transplant": {
+    "starting": false,
+    "connects_to": [],
+    "requires": "|Unlock Outer Space Birgirspallex Transplant|"
+  },
+  "Outer Space: Gobbleshaft Transplant": {
+    "starting": false,
+    "connects_to": [],
+    "requires": "|Unlock Outer Space Gobbleshaft Transplant|"
+  },
+  "Outer Space: Cubed Trangrifier Transplant": {
+    "starting": false,
+    "connects_to": [],
+    "requires": "|Unlock Outer Space Cubed Trangrifier Transplant|"
+  },
+  "Outer Space: Gavichal Transplant": {
+    "starting": false,
+    "connects_to": [],
+    "requires": "|Unlock Outer Space Gavichal Transplant|"
+  },
+  "Outer Space: Robbaloraz Transplant": {
+    "starting": false,
+    "connects_to": [],
+    "requires": "|Unlock Outer Space Robbaloraz Transplant|"
+  }
 }

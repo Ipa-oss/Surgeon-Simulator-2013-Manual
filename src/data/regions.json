@@ -35,131 +35,131 @@
   "Operating Room: Heart Transplant": {
     "starting": false,
     "connects_to": [],
-    "requires": "|Unlock Operating Room Heart Transplant|"
+    "requires": "|Unlock Operating Room Heart Transplant| AND |@Scalpels:1|"
   },
   "Operating Room: Double Kidney Transplant": {
     "starting": false,
     "connects_to": [],
-    "requires": "|Unlock Operating Room Double Kidney Transplant|"
+    "requires": "|Unlock Operating Room Double Kidney Transplant| AND |@Scalpels:1|"
   },
   "Operating Room: Brain Transplant": {
     "starting": false,
     "connects_to": [],
-    "requires": "|Unlock Operating Room Brain Transplant|"
+    "requires": "|Unlock Operating Room Brain Transplant| AND |@Scalpels:1|"
   },
   "Operating Room: Eye Transplant": {
     "starting": false,
     "connects_to": [],
-    "requires": "|Unlock Operating Room Eye Transplant|"
+    "requires": "|Unlock Operating Room Eye Transplant| AND |@Scalpels:1|"
   },
   "Operating Room: Teeth Transplant": {
     "starting": false,
     "connects_to": [],
-    "requires": "|Unlock Operating Room Teeth Transplant|"
+    "requires": "|Unlock Operating Room Teeth Transplant| AND (|Lancet| OR |Gut Scalpel| OR |Heart Scalpel/Eye Scalpel A| OR |Detachable Scalpel| OR |Eye Scalpel|)"
   },
   "Corridor: Heart Transplant": {
     "starting": false,
     "connects_to": [],
-    "requires": "|Unlock Corridor Heart Transplant|"
+    "requires": "|Unlock Corridor Heart Transplant| AND |@Scalpels:1|"
   },
   "Corridor: Double Kidney Transplant": {
     "starting": false,
     "connects_to": [],
-    "requires": "|Unlock Corridor Double Kidney Transplant|"
+    "requires": "|Unlock Corridor Double Kidney Transplant| AND |@Scalpels:1|"
   },
   "Corridor: Brain Transplant": {
     "starting": false,
     "connects_to": [],
-    "requires": "|Unlock Corridor Brain Transplant|"
+    "requires": "|Unlock Corridor Brain Transplant| AND |@Scalpels:1|"
   },
   "Corridor: Eye Transplant": {
     "starting": false,
     "connects_to": [],
-    "requires": "|Unlock Corridor Eye Transplant|"
+    "requires": "|Unlock Corridor Eye Transplant| AND |@Scalpels:1|"
   },
   "Corridor: Teeth Transplant": {
     "starting": false,
     "connects_to": [],
-    "requires": "|Unlock Corridor Teeth Transplant|"
+    "requires": "|Unlock Corridor Teeth Transplant| AND |@Scalpels:1|"
   },
   "Ambulance: Heart Transplant": {
     "starting": false,
     "connects_to": [],
-    "requires": "|Unlock Ambulance Heart Transplant|"
+    "requires": "|Unlock Ambulance Heart Transplant| AND |@Scalpels:1|"
   },
   "Ambulance: Double Kidney Transplant": {
     "starting": false,
     "connects_to": [],
-    "requires": "|Unlock Ambulance Double Kidney Transplant|"
+    "requires": "|Unlock Ambulance Double Kidney Transplant| AND |@Scalpels:1|"
   },
   "Ambulance: Brain Transplant": {
     "starting": false,
     "connects_to": [],
-    "requires": "|Unlock Ambulance Brain Transplant|"
+    "requires": "|Unlock Ambulance Brain Transplant| AND |@Scalpels:1|"
   },
   "Ambulance: Eye Transplant": {
     "starting": false,
     "connects_to": [],
-    "requires": "|Unlock Ambulance Eye Transplant|"
+    "requires": "|Unlock Ambulance Eye Transplant| AND |@Scalpels:1|"
   },
   "Ambulance: Teeth Transplant": {
     "starting": false,
     "connects_to": [],
-    "requires": "|Unlock Ambulance Teeth Transplant|"
+    "requires": "|Unlock Ambulance Teeth Transplant| AND (|Lancet| OR |Gut Scalpel| OR |Heart Scalpel/Eye Scalpel A| OR |Detachable Scalpel| OR |Gullet Knife|)"
   },
   "Space: Heart Transplant": {
     "starting": false,
     "connects_to": [],
-    "requires": "|Unlock Space Heart Transplant|"
+    "requires": "|Unlock Space Heart Transplant| AND |@Scalpels:1|"
   },
   "Space: Double Kidney Transplant": {
     "starting": false,
     "connects_to": [],
-    "requires": "|Unlock Space Double Kidney Transplant|"
+    "requires": "|Unlock Space Double Kidney Transplant| AND |@Scalpels:1|"
   },
   "Space: Brain Transplant": {
     "starting": false,
     "connects_to": [],
-    "requires": "|Unlock Space Brain Transplant|"
+    "requires": "|Unlock Space Brain Transplant| AND |@Scalpels:1|"
   },
   "Space: Eye Transplant": {
     "starting": false,
     "connects_to": [],
-    "requires": "|Unlock Space Eye Transplant|"
+    "requires": "|Unlock Space Eye Transplant| AND |@Scalpels:1|"
   },
   "Space: Teeth Transplant": {
     "starting": false,
     "connects_to": [],
-    "requires": "|Unlock Space Teeth Transplant|"
+    "requires": "|Unlock Space Teeth Transplant| AND |@Scalpels:1|"
   },
   "Outer Space: Pewdsball Transplant": {
     "starting": false,
     "connects_to": [],
-    "requires": "|Unlock Outer Space Pewdsball Transplant|"
+    "requires": "|Unlock Outer Space Pewdsball Transplant| AND |@Scalpels:1|"
   },
   "Outer Space: Birgirspallex Transplant": {
     "starting": false,
     "connects_to": [],
-    "requires": "|Unlock Outer Space Birgirspallex Transplant|"
+    "requires": "|Unlock Outer Space Birgirspallex Transplant| AND |@Scalpels:1|"
   },
   "Outer Space: Gobbleshaft Transplant": {
     "starting": false,
     "connects_to": [],
-    "requires": "|Unlock Outer Space Gobbleshaft Transplant|"
+    "requires": "|Unlock Outer Space Gobbleshaft Transplant| AND |@Scalpels:1|"
   },
   "Outer Space: Cubed Trangrifier Transplant": {
     "starting": false,
     "connects_to": [],
-    "requires": "|Unlock Outer Space Cubed Trangrifier Transplant|"
+    "requires": "|Unlock Outer Space Cubed Trangrifier Transplant| AND |@Scalpels:1|"
   },
   "Outer Space: Gavichal Transplant": {
     "starting": false,
     "connects_to": [],
-    "requires": "|Unlock Outer Space Gavichal Transplant|"
+    "requires": "|Unlock Outer Space Gavichal Transplant| AND |@Scalpels:1|"
   },
   "Outer Space: Robbaloraz Transplant": {
     "starting": false,
     "connects_to": [],
-    "requires": "|Unlock Outer Space Robbaloraz Transplant|"
+    "requires": "|Unlock Outer Space Robbaloraz Transplant| AND |@Scalpels:1|"
   }
 }

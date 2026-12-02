@@ -1,0 +1,15 @@
+Progressive Writing Tool:
+    1. Pen
+    2. Pencil
+
+Progressive Bone Removal Tool:
+    1. Fire Extinguisher
+    2. Oxygen Tank
+    3. Hatchet
+    4. Tiny Hammer
+    5. Hammer
+    6. Drill
+    7. Bonesaw
+    8. Buzzsaw
+
+In the current implementation, pick the first item available in a transplant you have when you recieve a Progressive item

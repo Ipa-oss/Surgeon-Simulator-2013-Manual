@@ -46,37 +46,49 @@
     {
       "count": 1,
       "name": "Lancet",
-      "category": [],
+      "category": [
+        "Scalpels"
+      ],
       "progression": true
     },
     {
       "count": 1,
       "name": "Gut Scalpel",
-      "category": [],
+      "category": [
+        "Scalpels"
+      ],
       "progression": true
     },
     {
       "count": 1,
       "name": "Heart Scalpel/Eye Scalpel A",
-      "category": [],
+      "category": [
+        "Scalpels"
+      ],
       "progression": true
     },
     {
       "count": 1,
       "name": "Detachable Scalpel",
-      "category": [],
+      "category": [
+        "Scalpels"
+      ],
       "progression": true
     },
     {
       "count": 1,
       "name": "Eye Scalpel",
-      "category": [],
+      "category": [
+        "Scalpels"
+      ],
       "progression": true
     },
     {
       "count": 1,
       "name": "Gullet Knife",
-      "category": [],
+      "category": [
+        "Scalpels"
+      ],
       "progression": true
     },
     {

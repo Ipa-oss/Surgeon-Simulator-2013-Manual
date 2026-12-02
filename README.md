@@ -1,12 +1,12 @@
 # Manual Surgeon Simulator 2013 for Archipelago
 ## Very WIP, but technically playable. Expect to be stuck a lot.
 
-You start with a random transplant unlocked.
-You send checks for each rank of a transplant you complete, except A-rank.
-Every time you get an A-rank transplant you progress towards your goal instead.
+You start with a random transplant and a random scalpel unlocked.
+You send checks for each rank of a transplant you complete.
+Every time you get an A-rank transplant you also progress towards your goal.
 The items you receive are Tools, Disks and transplant procedure unlocks.
 
-Ask the admin to give you a Progressive Bone Removal Tool and a cutting tool in a procedure you have, if you don't want to be stuck immediately.
+Ask the admin to give you a Progressive Bone Removal Tool in a procedure you have, if you don't want to be stuck immediately.
 
 **Progressive Writing Tool:**
 1. Pen

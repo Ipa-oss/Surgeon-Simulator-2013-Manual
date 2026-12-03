@@ -8,8 +8,68 @@
       "progression": true
     },
     {
-      "count": "8",
-      "name": "Progressive Bone Removal Tool",
+      "count": "1",
+      "name": "Hammer",
+      "category": [
+        "Standard Bone Removal Tool"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Drill",
+      "category": [
+        "Standard Bone Removal Tool"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Bonesaw",
+      "category": [
+        "Standard Bone Removal Tool"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Buzzsaw",
+      "category": [
+        "Standard Bone Removal Tool"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Fire Extinguisher",
+      "category": [
+        "Ambulance Bone Removal Tool"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Oxygen Tank",
+      "category": [
+        "Ambulance Bone Removal Tool"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Hatchet",
+      "category": [],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Tiny Hammer",
+      "category": [],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Thumper",
       "category": [],
       "progression": true
     },
@@ -112,12 +172,6 @@
     {
       "count": 1,
       "name": "Spoons",
-      "category": [],
-      "progression": true
-    },
-    {
-      "count": 1,
-      "name": "Electric Razor",
       "category": [],
       "progression": true
     },
@@ -244,6 +298,12 @@
     {
       "count": 1,
       "name": "Glue Stick",
+      "category": [],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Electric Razor",
       "category": [],
       "filler": true
     },

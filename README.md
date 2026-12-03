@@ -1,28 +1,16 @@
 # Manual Surgeon Simulator 2013 for Archipelago
 ## Very WIP, but technically playable. Expect to be stuck a lot.
 
-You start with a random transplant and a random scalpel unlocked.
+**BUILT FOR GOG VERSION OF SURGEON SIMULATOR 2013**, meet the medic and trump are not implemented.
+
+You start with a random transplant and two random items unlocked, which are either scalpels or bone removal tools or a mix of the two.
 You send checks for each rank of a transplant you complete.
 Every time you get an A-rank transplant you also progress towards your goal.
 The items you receive are Tools, Disks and transplant procedure unlocks.
 
-Ask the admin to give you a Progressive Bone Removal Tool in a procedure you have, if you don't want to be stuck immediately.
-
 **Progressive Writing Tool:**
 1. Pen
 2. Pencil
-
-**Progressive Bone Removal Tool:**
-1. Fire Extinguisher
-2. Oxygen Tank
-3. Hatchet
-4. Tiny Hammer
-5. Hammer
-6. Drill
-7. Bonesaw
-8. Buzzsaw
-
-In the current implementation, pick the first item available in a transplant you have when you recieve a Progressive Bone Removal Tool
 
 Original Manual README below:
 
